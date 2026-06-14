@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INUPOW — 6 Superalimentos para tu Metabolismo | Edén Muisca</title>
+  <meta name="description" content="Desinflamación abdominal, metabolismo y digestión con 6 superalimentos naturales. Sin estimulantes. 100% vegetal. Edén Muisca Colombia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    /* ── Reset ── */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    button { font: inherit; cursor: pointer; border: none; background: none; }
+
+    /* ── Brand tokens ── */
+    :root {
+      --bg:        #f5f5f0;
+      --border:    #e8e0d0;
+      --green:     #2d5a3d;
+      --green-dk:  #1e3d2a;
+      --gold:      #b8922a;
+      --body:      #3d3d3d;
+      --icon:      #4a7c5a;
+      --white:     #ffffff;
+
+      --ff:        'Poppins', system-ui, sans-serif;
+      --ease-out:  cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body {
+      font-family: var(--ff);
+      color: var(--body);
+      background: var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── Scroll reveal ── */
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: opacity .7s var(--ease-out), transform .7s var(--ease-out);
+    }
+    .reveal.hidden { opacity: 0; transform: translateY(32px); }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .reveal.hidden { transition: none; opacity: 1; transform: none; }
+    }
+
+    /* ── Layout helpers ── */
+    .wrap    { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+    .section { padding: 104px 28px; }
+    .section--white { background: var(--white); }
+    .section--dark  { background: var(--green-dk); color: var(--white); }
+
+    /* ── Typography scale ── */
+    .display {
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-weight: 900;
+      line-height: 1.0;
+      color: var(--green-dk);
+      text-wrap: balance;
+    }
+    .display--on-dark { color: var(--white); }
+    .heading-1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--green-dk);
+      text-wrap: balance;
+    }
+    .heading-2 {
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--green-dk);
+      text-wrap: balance;
+    }
+    .gold-accent { color: var(--gold); }
+    .green-accent { color: var(--green); }
+    .body-lg { font-size: 1.1rem; color: var(--body); line-height: 1.75; }
+    .body-md { font-size: 0.97rem; color: var(--body); line-height: 1.7; }
+    .label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--ff);
+      font-weight: 700;
+      border-radius: 4px;
+      transition: all .2s var(--ease-out);
+      white-space: nowrap;
+    }
+    .btn-solid {
+      background: var(--green);
+      color: var(--white);
+      padding: 16px 40px;
+      font-size: 1rem;
+    }
+    .btn-solid:hover { background: var(--green-dk); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(45,90,61,.35); }
+    .btn-solid--lg { padding: 20px 56px; font-size: 1.1rem; }
+    .btn-outline {
+      border: 2px solid var(--green);
+      color: var(--green);
+      padding: 14px 36px;
+      font-size: 0.95rem;
+    }
+    .btn-outline:hover { background: var(--green); color: var(--white); }
+    .btn-outline--white {
+      border-color: rgba(255,255,255,.5);
+      color: var(--white);
+    }
+    .btn-outline--white:hover { border-color: var(--white); background: rgba(255,255,255,.1); }
+
+    /* ── Trust chips ── */
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      align-items: center;
+    }
+    .trust-chip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: .82rem;
+      font-weight: 600;
+      color: rgba(255,255,255,.75);
+    }
+    .trust-chip--dark { color: var(--body); opacity: .75; }
+    .trust-chip svg { flex-shrink: 0; }
+
+    /* ═══════════════════════════════════
+       HEADER
+    ═══════════════════════════════════ */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      transition: background .3s ease, box-shadow .3s ease;
+    }
+    header.scrolled {
+      background: rgba(30,61,42,.97);
+      box-shadow: 0 2px 24px rgba(0,0,0,.2);
+      backdrop-filter: blur(12px);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 28px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .nav-brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .nav-brand-sub {
+      font-size: .65rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.55);
+    }
+    .nav-brand-name {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -.01em;
+    }
+    .nav-brand-name span { color: var(--gold); }
+
+    /* ═══════════════════════════════════
+       HERO — drenched dark green
+    ═══════════════════════════════════ */
+    .hero {
+      background: var(--green-dk);
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 120px 28px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Organic texture overlay */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 40%, rgba(45,90,61,.4) 0%, transparent 60%),
+        radial-gradient(ellipse 50% 80% at 20% 80%, rgba(184,146,42,.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 400px;
+      gap: 80px;
+      align-items: center;
+      max-width: 1120px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .hero-eyebrow-line {
+      width: 40px;
+      height: 2px;
+      background: var(--gold);
+    }
+    .hero-eyebrow-text {
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .hero h1 {
+      font-size: clamp(3rem, 6.5vw, 5rem);
+      font-weight: 900;
+      line-height: 1.0;
+      color: var(--white);
+      margin-bottom: 28px;
+      text-wrap: balance;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--gold);
+    }
+    .hero-sub {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,.72);
+      margin-bottom: 12px;
+      max-width: 520px;
+      line-height: 1.7;
+    }
+    .hero-ing-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 36px;
+    }
+    .ing-chip {
+      font-size: .78rem;
+      font-weight: 600;
+      padding: 5px 13px;
+      border-radius: 2px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.15);
+      color: rgba(255,255,255,.8);
+      letter-spacing: .02em;
+    }
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 18px;
+    }
+    .hero-cta-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .hero-social-proof {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .stars-gold { color: var(--gold); font-size: 1.05rem; letter-spacing: 2px; }
+    .proof-text {
+      font-size: .84rem;
+      font-weight: 600;
+      color: rgba(255,255,255,.65);
+    }
+
+    /* Product visual */
+    .hero-product {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      position: relative;
+    }
+    .product-glow {
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(45,90,61,.5) 0%, transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+    .product-frame {
+      position: relative;
+      z-index: 1;
+      width: 280px;
+      height: 340px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 12px;
+      animation: floatY 5s ease-in-out infinite;
+    }
+    @keyframes floatY {
+      0%,100% { transform: translateY(0); }
+      50%      { transform: translateY(-14px); }
+    }
+    .product-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .product-frame-fallback {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .product-frame-fallback .big-leaf { font-size: 4rem; }
+    .product-frame-fallback .prod-name {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: .05em;
+    }
+    .product-frame-fallback .prod-sub {
+      font-size: .75rem;
+      font-weight: 600;
+      color: rgba(255,255,255,.5);
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .product-tag {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      background: var(--gold);
+      color: var(--white);
+      font-size: .72rem;
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 2px;
+      text-align: center;
+      line-height: 1.3;
+      letter-spacing: .02em;
+      z-index: 2;
+    }
+    .product-price-tag {
+      background: var(--white);
+      border-radius: 4px;
+      padding: 14px 24px;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 280px;
+    }
+    .price-main {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--green-dk);
+      line-height: 1;
+    }
+    .price-detail {
+      font-size: .78rem;
+      color: #888;
+      margin-top: 2px;
+      font-weight: 500;
+    }
+
+    /* ═══════════════════════════════════
+       SOCIAL PROOF BAR
+    ═══════════════════════════════════ */
+    .proof-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 22px 28px;
+    }
+    .proof-bar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .proof-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .proof-item-icon {
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+    .proof-item-text { font-size: .88rem; font-weight: 600; color: var(--green-dk); }
+
+    /* ═══════════════════════════════════
+       PAIN — asymmetric 2-col
+    ═══════════════════════════════════ */
+    .pain-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .pain-left .label { margin-bottom: 20px; display: block; }
+    .pain-left .heading-1 { margin-bottom: 24px; }
+    .pain-left p { color: var(--body); line-height: 1.75; font-size: 1.05rem; margin-bottom: 0; }
+    .pain-insight {
+      margin-top: 32px;
+      padding: 20px 24px;
+      border-left: 3px solid var(--gold);
+      background: var(--white);
+    }
+    .pain-insight p { font-size: .95rem; color: var(--body); font-style: italic; line-height: 1.7; }
+    .pain-right {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-top: 8px;
+    }
+    .symptom-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 18px 20px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .symptom-row:hover { border-color: var(--green); transform: translateX(4px); }
+    .symptom-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+      margin-top: 6px;
+    }
+    .symptom-text { font-size: .95rem; font-weight: 500; color: var(--body); line-height: 1.55; }
+
+    /* ═══════════════════════════════════
+       EDUCATION — root cause
+    ═══════════════════════════════════ */
+    .edu-layout {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .edu-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: end;
+      margin-bottom: 64px;
+    }
+    .edu-header .label { margin-bottom: 16px; display: block; }
+    .edu-body { color: var(--body); line-height: 1.75; font-size: 1.05rem; }
+    .edu-body strong { color: var(--green-dk); font-weight: 700; }
+    .causes-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2px;
+      background: var(--border);
+    }
+    .cause-tile {
+      background: var(--bg);
+      padding: 32px 28px;
+      transition: background .2s ease;
+    }
+    .cause-tile:hover { background: var(--white); }
+    .cause-tile-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--green-dk);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .cause-tile-icon svg { width: 22px; height: 22px; }
+    .cause-tile h3 { font-size: 1rem; font-weight: 700; color: var(--green-dk); margin-bottom: 8px; }
+    .cause-tile p { font-size: .85rem; color: var(--body); line-height: 1.6; }
+
+    /* ═══════════════════════════════════
+       PRODUCT INTRO — editorial
+    ═══════════════════════════════════ */
+    .product-intro-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .product-visual-col {
+      position: relative;
+    }
+    .product-big-bg {
+      position: absolute;
+      inset: -32px;
+      background: var(--green-dk);
+      border-radius: 4px;
+      z-index: 0;
+    }
+    .product-img-box {
+      position: relative;
+      z-index: 1;
+      aspect-ratio: 3/4;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 420px;
+      overflow: hidden;
+    }
+    .product-img-box img { width: 100%; height: 100%; object-fit: cover; }
+    .product-img-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,.3);
+    }
+    .product-img-placeholder .p-icon { font-size: 5rem; }
+    .product-img-placeholder .p-name { font-size: 2rem; font-weight: 900; color: rgba(255,255,255,.5); letter-spacing: .05em; }
+    .product-img-placeholder .p-sub  { font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+    .product-invima-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: var(--gold);
+      color: var(--white);
+      font-size: .72rem;
+      font-weight: 800;
+      padding: 10px 16px;
+      border-radius: 2px;
+      line-height: 1.4;
+      text-align: center;
+    }
+    .product-text-col .label { margin-bottom: 16px; display: block; }
+    .product-text-col .heading-1 { margin-bottom: 20px; }
+    .product-tagline {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--green);
+      line-height: 1.55;
+      margin-bottom: 28px;
+      padding-left: 16px;
+      border-left: 3px solid var(--gold);
+    }
+    .product-facts {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+    .fact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .95rem;
+      color: var(--body);
+    }
+    .fact-check {
+      color: var(--icon);
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* ═══════════════════════════════════
+       INGREDIENTS — bento grid
+    ═══════════════════════════════════ */
+    .ing-header {
+      max-width: 1120px;
+      margin: 0 auto 52px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .ing-big-num {
+      font-size: clamp(6rem, 12vw, 10rem);
+      font-weight: 900;
+      color: var(--green-dk);
+      line-height: 1;
+      opacity: .12;
+    }
+    .ing-header-text .label { margin-bottom: 12px; display: block; }
+    .bento {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: auto auto;
+      gap: 3px;
+      background: var(--border);
+    }
+    .bento-card {
+      background: var(--white);
+      padding: 32px 30px;
+      transition: background .2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .bento-card:hover { background: var(--green-dk); }
+    .bento-card:hover .bc-name { color: var(--white); }
+    .bento-card:hover .bc-body { color: rgba(255,255,255,.72); }
+    .bento-card:hover .bc-num  { color: var(--gold); }
+    .bento-card--wide { grid-column: span 2; }
+    .bc-num {
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      transition: color .2s;
+    }
+    .bc-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--green-dk);
+      margin-bottom: 10px;
+      transition: color .2s;
+    }
+    .bc-body {
+      font-size: .9rem;
+      color: var(--body);
+      line-height: 1.65;
+      transition: color .2s;
+    }
+    .ing-note {
+      max-width: 1120px;
+      margin: 24px auto 0;
+      font-size: .82rem;
+      color: #999;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    /* ═══════════════════════════════════
+       BENEFITS — zig-zag
+    ═══════════════════════════════════ */
+    .benefits-header {
+      max-width: 700px;
+      margin: 0 auto 64px;
+      text-align: center;
+    }
+    .benefits-header .heading-1 { margin-bottom: 16px; }
+    .zigzag {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .zz-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--border);
+      gap: 2px;
+    }
+    .zz-row:nth-child(even) .zz-icon-col { order: 2; }
+    .zz-text-col {
+      background: var(--white);
+      padding: 40px 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .zz-icon-col {
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 180px;
+      font-size: 4rem;
+    }
+    .zz-text-col h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--green-dk);
+      margin-bottom: 8px;
+    }
+    .zz-text-col p { font-size: .92rem; color: var(--body); line-height: 1.65; }
+    .benefits-disclaimer {
+      max-width: 1120px;
+      margin: 32px auto 0;
+      font-size: .8rem;
+      color: #aaa;
+      text-align: center;
+    }
+
+    /* ═══════════════════════════════════
+       HOW TO USE — 3-step editorial
+    ═══════════════════════════════════ */
+    .usage-layout {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .usage-header { margin-bottom: 56px; }
+    .usage-header .label { margin-bottom: 14px; display: block; }
+    .usage-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: var(--border);
+      margin-bottom: 40px;
+    }
+    .usage-step-card {
+      background: var(--green-dk);
+      padding: 44px 36px;
+      position: relative;
+    }
+    .usage-step-card:nth-child(even) { background: var(--green); }
+    .step-num {
+      font-size: 5rem;
+      font-weight: 900;
+      color: rgba(255,255,255,.08);
+      line-height: 1;
+      position: absolute;
+      top: 20px;
+      right: 24px;
+    }
+    .step-content { position: relative; z-index: 1; }
+    .step-label {
+      font-size: .7rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+      display: block;
+    }
+    .step-title { font-size: 1.2rem; font-weight: 700; color: var(--white); margin-bottom: 10px; }
+    .step-body  { font-size: .9rem; color: rgba(255,255,255,.72); line-height: 1.65; }
+    .usage-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .usage-chip {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 9px 18px;
+      border-radius: 2px;
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--green-dk);
+    }
+
+    /* ═══════════════════════════════════
+       COMPARISON — clean table
+    ═══════════════════════════════════ */
+    .comparison-layout {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .comparison-header-text { text-align: center; margin-bottom: 52px; }
+    .comparison-header-text .heading-1 { margin-bottom: 14px; }
+    .comp-table {
+      background: var(--white);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .comp-thead {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      background: var(--green-dk);
+      color: var(--white);
+    }
+    .comp-thead div {
+      padding: 18px 20px;
+      font-size: .82rem;
+      font-weight: 700;
+      text-align: center;
+    }
+    .comp-thead div:first-child { text-align: left; }
+    .comp-thead div:last-child { color: var(--gold); }
+    .comp-tbody-row {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      border-bottom: 1px solid var(--border);
+      align-items: center;
+    }
+    .comp-tbody-row:last-child { border-bottom: none; }
+    .comp-tbody-row:nth-child(even) { background: var(--bg); }
+    .comp-tbody-row div {
+      padding: 16px 20px;
+      font-size: .88rem;
+      text-align: center;
+      color: var(--body);
+    }
+    .comp-tbody-row div:first-child { text-align: left; font-weight: 500; }
+    .c-yes { color: var(--icon); font-weight: 800; font-size: 1.1rem; }
+    .c-no  { color: #ccc; font-size: 1.1rem; }
+    .c-inupow { font-weight: 800; color: var(--green); font-size: 1.1rem; }
+
+    /* ═══════════════════════════════════
+       TESTIMONIALS — varied layout
+    ═══════════════════════════════════ */
+    .testi-header { text-align: center; margin-bottom: 56px; }
+    .testi-header .heading-1 { margin-bottom: 14px; }
+    .testi-header p { font-size: 1rem; color: var(--body); max-width: 520px; margin: 0 auto; }
+    .testi-grid {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: auto auto;
+      gap: 20px;
+    }
+    .testi-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: transform .3s var(--ease-out), box-shadow .3s var(--ease-out);
+    }
+    .testi-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(45,90,61,.12); }
+    .testi-card--featured {
+      grid-column: span 2;
+      background: var(--green-dk);
+    }
+    .testi-card--featured .testi-quote { color: rgba(255,255,255,.85); }
+    .testi-card--featured .testi-name  { color: var(--white); }
+    .testi-card--featured .testi-city  { color: rgba(255,255,255,.5); }
+    .testi-card--featured .testi-stars { color: var(--gold); }
+    .testi-quote-mark {
+      font-size: 3rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: .8;
+      font-family: Georgia, serif;
+    }
+    .testi-card--featured .testi-quote-mark { opacity: .5; }
+    .testi-stars { color: var(--gold); font-size: .95rem; letter-spacing: 2px; }
+    .testi-quote { font-size: .97rem; color: var(--body); line-height: 1.7; flex: 1; }
+    .testi-author { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+    .testi-avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .testi-card--featured .testi-avatar { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.15); }
+    .testi-name { font-size: .9rem; font-weight: 700; color: var(--green-dk); }
+    .testi-city { font-size: .78rem; color: #aaa; }
+    .testi-mid-cta { text-align: center; margin-top: 48px; }
+
+    /* ═══════════════════════════════════
+       BRAND — dark section
+    ═══════════════════════════════════ */
+    .brand-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .brand-text .heading-1 { color: var(--white); margin-bottom: 20px; }
+    .brand-text p { color: rgba(255,255,255,.72); font-size: 1.05rem; line-height: 1.75; margin-bottom: 16px; }
+    .brand-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .brand-badge {
+      border: 1px solid rgba(255,255,255,.2);
+      color: rgba(255,255,255,.8);
+      font-size: .82rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .brand-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      background: rgba(255,255,255,.08);
+    }
+    .brand-stat {
+      background: rgba(255,255,255,.04);
+      padding: 32px 28px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.06);
+    }
+    .bs-num { font-size: 2.5rem; font-weight: 900; color: var(--gold); line-height: 1; margin-bottom: 6px; }
+    .bs-lbl { font-size: .82rem; color: rgba(255,255,255,.55); font-weight: 500; }
+
+    /* ═══════════════════════════════════
+       BUY BOX
+    ═══════════════════════════════════ */
+    .buybox-layout {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .buybox-header { text-align: center; margin-bottom: 52px; }
+    .buybox-header .heading-1 { margin-bottom: 12px; }
+    .buybox-header p { font-size: 1rem; color: var(--body); }
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3px;
+      background: var(--border);
+      margin-bottom: 40px;
+    }
+    .pkg {
+      background: var(--white);
+      padding: 36px 28px;
+      position: relative;
+      cursor: pointer;
+      transition: background .2s ease;
+      border: 2px solid transparent;
+    }
+    .pkg:hover { background: var(--bg); }
+    .pkg.active {
+      background: var(--white);
+      border-color: var(--green);
+      z-index: 1;
+    }
+    .pkg-popular {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: var(--white);
+      font-size: .7rem;
+      font-weight: 800;
+      padding: 4px 14px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .pkg-frascos { font-size: .75rem; font-weight: 700; color: var(--gold); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 10px; }
+    .pkg-price { font-size: 2.2rem; font-weight: 900; color: var(--green-dk); line-height: 1; margin-bottom: 4px; }
+    .pkg-duration { font-size: .78rem; color: #999; margin-bottom: 16px; }
+    .pkg-desc { font-size: .85rem; color: var(--body); line-height: 1.55; }
+    .pkg-saving {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: .75rem;
+      font-weight: 700;
+      color: var(--icon);
+      background: rgba(74,124,90,.1);
+      padding: 3px 10px;
+    }
+    .buybox-cta { text-align: center; margin-bottom: 28px; }
+    .buybox-trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 24px;
+    }
+
+    /* ═══════════════════════════════════
+       FAQ
+    ═══════════════════════════════════ */
+    .faq-layout {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .faq-header { text-align: center; margin-bottom: 48px; }
+    .faq-header .heading-1 { margin-bottom: 12px; }
+    .faq-list { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item:first-child { border-top: 1px solid var(--border); }
+    .faq-q {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 0;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: .97rem;
+      color: var(--green-dk);
+      gap: 16px;
+      user-select: none;
+    }
+    .faq-q:hover { color: var(--green); }
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      border: 1.5px solid var(--border);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: .7rem;
+      color: var(--green);
+      transition: transform .3s ease, background .2s;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--green); color: var(--white); border-color: var(--green); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+    .faq-item.open .faq-a { max-height: 300px; }
+    .faq-a-inner { padding: 0 0 20px; font-size: .93rem; color: var(--body); line-height: 1.72; }
+
+    /* ═══════════════════════════════════
+       COMBOS
+    ═══════════════════════════════════ */
+    .combos-header { text-align: center; margin-bottom: 52px; }
+    .combos-header .heading-1 { margin-bottom: 12px; }
+    .combos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, auto);
+      gap: 3px;
+      background: var(--border);
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .combo-card {
+      background: var(--white);
+      padding: 36px 32px;
+      transition: background .2s ease;
+    }
+    .combo-card:hover { background: var(--bg); }
+    .combo-tag {
+      font-size: .7rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+      display: block;
+    }
+    .combo-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--green-dk); margin-bottom: 6px; }
+    .combo-products { font-size: .88rem; font-weight: 600; color: var(--green); margin-bottom: 10px; }
+    .combo-card p { font-size: .88rem; color: var(--body); line-height: 1.62; }
+
+    /* ═══════════════════════════════════
+       CLOSE
+    ═══════════════════════════════════ */
+    .close-layout {
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .close-layout .heading-1 { color: var(--white); margin-bottom: 20px; font-size: clamp(2rem, 4vw, 3rem); }
+    .close-layout > p { color: rgba(255,255,255,.72); font-size: 1.05rem; line-height: 1.75; margin-bottom: 44px; }
+    .guarantee {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      text-align: left;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      padding: 28px 32px;
+      margin-bottom: 44px;
+      max-width: 560px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .guarantee-icon { font-size: 2.2rem; flex-shrink: 0; line-height: 1; }
+    .guarantee-body h4 { font-size: 1rem; font-weight: 700; color: var(--white); margin-bottom: 6px; }
+    .guarantee-body p  { font-size: .88rem; color: rgba(255,255,255,.65); line-height: 1.65; }
+    .close-cta { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+    .close-trust { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; }
+
+    /* ═══════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════ */
+    footer {
+      background: #0f1f14;
+      color: rgba(255,255,255,.4);
+      padding: 28px 28px;
+      text-align: center;
+      font-size: .78rem;
+      line-height: 1.7;
+    }
+    footer strong { color: rgba(255,255,255,.65); }
+
+    /* ═══════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════ */
+    @media (max-width: 900px) {
+      .section { padding: 72px 20px; }
+      .hero { padding: 100px 20px 72px; }
+      .hero-grid        { grid-template-columns: 1fr; gap: 48px; }
+      .hero-product     { order: -1; }
+      .product-frame    { width: 220px; height: 270px; }
+      .pain-layout      { grid-template-columns: 1fr; gap: 40px; }
+      .edu-header       { grid-template-columns: 1fr; gap: 28px; }
+      .causes-grid      { grid-template-columns: 1fr 1fr; }
+      .product-intro-layout { grid-template-columns: 1fr; }
+      .product-big-bg   { display: none; }
+      .product-img-box  { min-height: 280px; }
+      .bento            { grid-template-columns: 1fr 1fr; }
+      .bento-card--wide { grid-column: span 2; }
+      .zz-row           { grid-template-columns: 1fr; }
+      .zz-row:nth-child(even) .zz-icon-col { order: 0; }
+      .zz-icon-col      { min-height: 100px; }
+      .usage-steps-grid { grid-template-columns: 1fr; }
+      .testi-grid       { grid-template-columns: 1fr; }
+      .testi-card--featured { grid-column: span 1; }
+      .brand-layout     { grid-template-columns: 1fr; gap: 44px; }
+      .packages         { grid-template-columns: 1fr; max-width: 380px; margin-left: auto; margin-right: auto; background: none; gap: 12px; }
+      .pkg              { border: 1px solid var(--border); }
+      .combos-grid      { grid-template-columns: 1fr; }
+      .comp-thead, .comp-tbody-row { grid-template-columns: 1.8fr 1fr 1fr 1fr; font-size: .78rem; }
+      .comp-thead div, .comp-tbody-row div { padding: 14px 12px; }
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2.4rem; }
+      .bento   { grid-template-columns: 1fr; }
+      .bento-card--wide { grid-column: span 1; }
+      .causes-grid { grid-template-columns: 1fr; }
+      .ing-header  { grid-template-columns: 1fr; }
+      .ing-big-num { display: none; }
+      .guarantee { flex-direction: column; text-align: center; }
+      .comp-table { overflow-x: auto; }
+      .comp-thead, .comp-tbody-row { min-width: 520px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════
+     HEADER
+══════════════════════════════ -->
+<header id="site-header">
+  <nav class="nav">
+    <div class="nav-brand">
+      <span class="nav-brand-sub">Edén Muisca</span>
+      <span class="nav-brand-name">INU<span>POW</span></span>
+    </div>
+    <a href="#buybox" class="btn btn-outline btn-outline--white">Comprar — $75.000</a>
+  </nav>
+</header>
+
+<!-- ══════════════════════════════
+     HERO
+══════════════════════════════ -->
+<section class="hero">
+  <div class="hero-grid">
+
+    <div class="hero-text">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-line"></div>
+        <span class="hero-eyebrow-text">Edén Muisca · Colombia</span>
+      </div>
+      <h1>Tu cuerpo puede<br>procesar <em>mejor.</em></h1>
+      <p class="hero-sub">6 superalimentos naturales en un solo comprimido diario para apoyar tu metabolismo, digestión y desinflamación abdominal desde adentro.</p>
+      <div class="hero-ing-row">
+        <span class="ing-chip">Inulina</span>
+        <span class="ing-chip">Espirulina</span>
+        <span class="ing-chip">Jengibre</span>
+        <span class="ing-chip">Alcachofa</span>
+        <span class="ing-chip">Cúrcuma</span>
+        <span class="ing-chip">Pimienta Negra</span>
+      </div>
+      <div class="hero-cta-group">
+        <div class="hero-cta-row">
+          <a href="#buybox" class="btn btn-solid btn-solid--lg">Comenzar mi proceso</a>
+          <a href="#ingredientes" class="btn btn-outline btn-outline--white">Ver ingredientes</a>
+        </div>
+        <div class="hero-social-proof">
+          <span class="stars-gold">★★★★★</span>
+          <span class="proof-text">Cientos de colombianas ya lo usan · Registro INVIMA NSA-0015941-2024</span>
+        </div>
+        <div class="trust-row">
+          <span class="trust-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            100% Vegetal
+          </span>
+          <span class="trust-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Sin estimulantes
+          </span>
+          <span class="trust-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Envío a toda Colombia
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-product">
+      <div class="product-glow"></div>
+      <div class="product-frame">
+        <img src="producto-inupow.png" alt="INUPOW 60 comprimidos Edén Muisca"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="product-frame-fallback" style="display:none;">
+          <div class="big-leaf">🌿</div>
+          <div class="prod-name">INUPOW</div>
+          <div class="prod-sub">60 Comprimidos</div>
+        </div>
+        <div class="product-tag">60<br>comprimidos</div>
+      </div>
+      <div class="product-price-tag">
+        <div class="price-main">$75.000 <small style="font-size:1rem;font-weight:600;color:#aaa">COP</small></div>
+        <div class="price-detail">30–60 días de suministro</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     PROOF BAR
+══════════════════════════════ -->
+<div class="proof-bar">
+  <div class="proof-bar-inner">
+    <div class="proof-item">
+      <span class="proof-item-icon">🌿</span>
+      <span class="proof-item-text">6 Superalimentos</span>
+    </div>
+    <div class="proof-item">
+      <span class="proof-item-icon">✓</span>
+      <span class="proof-item-text">INVIMA NSA-0015941-2024</span>
+    </div>
+    <div class="proof-item">
+      <span class="proof-item-icon">🇨🇴</span>
+      <span class="proof-item-text">Marca Colombiana</span>
+    </div>
+    <div class="proof-item">
+      <span class="proof-item-icon">⚡</span>
+      <span class="proof-item-text">Sin Estimulantes</span>
+    </div>
+    <div class="proof-item">
+      <span class="proof-item-icon">📦</span>
+      <span class="proof-item-text">Envío Nacional</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════
+     PAIN
+══════════════════════════════ -->
+<section class="section reveal hidden">
+  <div class="pain-layout">
+    <div class="pain-left">
+      <span class="label">¿Te identificas?</span>
+      <h2 class="heading-1">Cuando el cuerpo pide ayuda, hay señales que no deberías ignorar.</h2>
+      <p>El metabolismo lento, la inflamación persistente y la ansiedad por comer no siempre son falta de voluntad. A veces el cuerpo simplemente necesita el apoyo correcto.</p>
+      <div class="pain-insight">
+        <p>"No es tu fuerza de voluntad. Puede ser tu digestión, tu hígado o la inflamación interna trabajando en tu contra."</p>
+      </div>
+    </div>
+    <div class="pain-right">
+      <div class="symptom-row reveal hidden" style="transition-delay:.05s">
+        <div class="symptom-dot"></div>
+        <span class="symptom-text">Me siento inflamada aunque intente comer bien</span>
+      </div>
+      <div class="symptom-row reveal hidden" style="transition-delay:.1s">
+        <div class="symptom-dot"></div>
+        <span class="symptom-text">Mi metabolismo está muy lento y no bajo de peso</span>
+      </div>
+      <div class="symptom-row reveal hidden" style="transition-delay:.15s">
+        <div class="symptom-dot"></div>
+        <span class="symptom-text">Me da mucha ansiedad por comer entre comidas</span>
+      </div>
+      <div class="symptom-row reveal hidden" style="transition-delay:.2s">
+        <div class="symptom-dot"></div>
+        <span class="symptom-text">Termino el día sin energía y con sensación de pesadez</span>
+      </div>
+      <div class="symptom-row reveal hidden" style="transition-delay:.25s">
+        <div class="symptom-dot"></div>
+        <span class="symptom-text">He intentado de todo y nada funciona a largo plazo</span>
+      </div>
+      <div class="symptom-row reveal hidden" style="transition-delay:.3s">
+        <div class="symptom-dot"></div>
+        <span class="symptom-text">Me siento pesada y llena después de cada comida</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     EDUCATION — root cause
+══════════════════════════════ -->
+<section class="section section--white reveal hidden">
+  <div class="edu-layout">
+    <div class="edu-header">
+      <div>
+        <span class="label">La causa raíz</span>
+        <h2 class="heading-1" style="margin-top:14px;">El problema no siempre es<br>lo que comes.</h2>
+      </div>
+      <div>
+        <p class="edu-body">Cuando la microbiota intestinal está desequilibrada, el hígado sobrecargado o existe inflamación crónica de bajo grado, el cuerpo no puede metabolizar eficientemente. <strong>Los superalimentos no te privan de nada — apoyan los órganos que hacen el trabajo real.</strong></p>
+      </div>
+    </div>
+    <div class="causes-grid">
+      <div class="cause-tile reveal hidden" style="transition-delay:.05s">
+        <div class="cause-tile-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+        </div>
+        <h3>Microbiota<br>desequilibrada</h3>
+        <p>Afecta digestión, saciedad y control del peso desde adentro</p>
+      </div>
+      <div class="cause-tile reveal hidden" style="transition-delay:.1s">
+        <div class="cause-tile-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <h3>Hígado<br>sobrecargado</h3>
+        <p>Ralentiza el metabolismo de grasas y acumula toxinas</p>
+      </div>
+      <div class="cause-tile reveal hidden" style="transition-delay:.15s">
+        <div class="cause-tile-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zM12 6v6l4 2"/></svg>
+        </div>
+        <h3>Inflamación<br>crónica</h3>
+        <p>Genera hinchazón abdominal y cansancio persistente</p>
+      </div>
+      <div class="cause-tile reveal hidden" style="transition-delay:.2s">
+        <div class="cause-tile-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+        </div>
+        <h3>Metabolismo<br>lento</h3>
+        <p>Dificultad para procesar y quemar energía eficientemente</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     PRODUCT INTRO
+══════════════════════════════ -->
+<section class="section reveal hidden">
+  <div class="product-intro-layout">
+    <div class="product-visual-col">
+      <div class="product-big-bg"></div>
+      <div class="product-img-box">
+        <img src="producto-inupow.png" alt="INUPOW frasco 60 comprimidos"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="product-img-placeholder" style="display:none;">
+          <div class="p-icon">🌿</div>
+          <div class="p-name">INUPOW</div>
+          <div class="p-sub">60 Comprimidos · 30g</div>
+        </div>
+        <div class="product-invima-badge">INVIMA<br>NSA-0015941-2024</div>
+      </div>
+    </div>
+    <div class="product-text-col">
+      <span class="label">La solución natural</span>
+      <h2 class="heading-1" style="margin-top:14px;margin-bottom:20px;">Conoce INUPOW: tu ritual de bienestar en 1 comprimido al día</h2>
+      <p class="product-tagline">6 superalimentos para apoyar tu metabolismo, digestión, desinflamación abdominal y función hepática. Sin estimulantes. Sin azúcar. 100% vegetal.</p>
+      <ul class="product-facts">
+        <li class="fact-row"><span class="fact-check">✓</span> 60 comprimidos — 30 a 60 días de suministro</li>
+        <li class="fact-row"><span class="fact-check">✓</span> Fórmula 100% vegetal, sin aditivos artificiales</li>
+        <li class="fact-row"><span class="fact-check">✓</span> Sin cafeína ni ningún estimulante</li>
+        <li class="fact-row"><span class="fact-check">✓</span> Registro sanitario INVIMA vigente</li>
+        <li class="fact-row"><span class="fact-check">✓</span> Marca colombiana con ingredientes trazables</li>
+      </ul>
+      <a href="#buybox" class="btn btn-solid btn-solid--lg">Comprar ahora — $75.000 COP</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     INGREDIENTS — bento
+══════════════════════════════ -->
+<section id="ingredientes" class="section section--white reveal hidden">
+  <div class="ing-header">
+    <div class="ing-big-num">6</div>
+    <div class="ing-header-text">
+      <span class="label">Fórmula transparente</span>
+      <h2 class="heading-1" style="margin-top:12px;">Cada ingrediente tiene un propósito. Nada está de relleno.</h2>
+    </div>
+  </div>
+  <div class="bento">
+    <div class="bento-card bento-card--wide reveal hidden" style="transition-delay:.05s">
+      <div class="bc-num">01 · Prebiótico</div>
+      <div class="bc-name">Inulina</div>
+      <p class="bc-body">Fibra prebiótica natural que alimenta la microbiota intestinal, aumenta la sensación de saciedad y reduce el apetito entre comidas. Base de todo el proceso digestivo.</p>
+    </div>
+    <div class="bento-card reveal hidden" style="transition-delay:.1s">
+      <div class="bc-num">02 · Proteína vegetal</div>
+      <div class="bc-name">Espirulina</div>
+      <p class="bc-body">Proteína vegetal completa con antioxidantes. Aporta energía natural sin estimulantes y apoya la regeneración celular.</p>
+    </div>
+    <div class="bento-card reveal hidden" style="transition-delay:.1s">
+      <div class="bc-num">03 · Digestivo</div>
+      <div class="bc-name">Jengibre</div>
+      <p class="bc-body">Antiinflamatorio natural que mejora el tránsito, reduce la hinchazón abdominal y activa los jugos gástricos.</p>
+    </div>
+    <div class="bento-card reveal hidden" style="transition-delay:.15s">
+      <div class="bc-num">04 · Hígado</div>
+      <div class="bc-name">Alcachofa</div>
+      <p class="bc-body">Apoya la función hepática y el drenaje biliar. Ayuda a controlar el colesterol y a desinflamar el hígado de forma suave.</p>
+    </div>
+    <div class="bento-card reveal hidden" style="transition-delay:.2s">
+      <div class="bc-num">05 · Antiinflamatorio</div>
+      <div class="bc-name">Cúrcuma</div>
+      <p class="bc-body">Uno de los antiinflamatorios naturales más potentes. Protege el hígado y apoya el metabolismo activo.</p>
+    </div>
+    <div class="bento-card reveal hidden" style="transition-delay:.25s">
+      <div class="bc-num">06 · Potenciador</div>
+      <div class="bc-name">Pimienta Negra</div>
+      <p class="bc-body">La piperina potencia la absorción de la cúrcuma hasta un 2.000%. Sin ella, la cúrcuma sola no se aprovecha.</p>
+    </div>
+  </div>
+  <p class="ing-note">Sin colorantes · Sin azúcar añadida · Sin estimulantes artificiales · Solo lo que tu cuerpo necesita</p>
+</section>
+
+<!-- ══════════════════════════════
+     BENEFITS — zig-zag
+══════════════════════════════ -->
+<section class="section reveal hidden">
+  <div class="benefits-header">
+    <span class="label" style="color:var(--gold)">Lo que vas a sentir</span>
+    <h2 class="heading-1" style="margin-top:14px;">¿Qué apoya INUPOW<br>en tu cuerpo?</h2>
+  </div>
+  <div class="zigzag">
+    <div class="zz-row reveal hidden">
+      <div class="zz-text-col">
+        <h3>Metabolismo más activo</h3>
+        <p>Los 6 ingredientes actúan en sinergia para activar los procesos metabólicos naturales. No es un quemador — es apoyo real para que tu cuerpo funcione mejor.</p>
+      </div>
+      <div class="zz-icon-col">🔥</div>
+    </div>
+    <div class="zz-row reveal hidden">
+      <div class="zz-text-col">
+        <h3>Menos inflamación abdominal</h3>
+        <p>Jengibre y cúrcuma trabajan juntos para reducir la inflamación sistémica. La hinchazón disminuye progresivamente con el uso constante.</p>
+      </div>
+      <div class="zz-icon-col">😌</div>
+    </div>
+    <div class="zz-row reveal hidden">
+      <div class="zz-text-col">
+        <h3>Digestión fluida y sin pesadez</h3>
+        <p>Inulina y jengibre mejoran el tránsito y la flora intestinal. Esa sensación de pesadez post-comida va desapareciendo con las semanas.</p>
+      </div>
+      <div class="zz-icon-col">🌿</div>
+    </div>
+    <div class="zz-row reveal hidden">
+      <div class="zz-text-col">
+        <h3>Hígado apoyado naturalmente</h3>
+        <p>Alcachofa y cúrcuma apoyan la función hepática. Un hígado bien apoyado procesa mejor, filtra más y contribuye al equilibrio metabólico general.</p>
+      </div>
+      <div class="zz-icon-col">❤️</div>
+    </div>
+    <div class="zz-row reveal hidden">
+      <div class="zz-text-col">
+        <h3>Menos ansiedad por comer</h3>
+        <p>La inulina aumenta la saciedad y equilibra la microbiota. Muchas usuarias reportan una reducción notable de la ansiedad entre comidas desde la segunda semana.</p>
+      </div>
+      <div class="zz-icon-col">⚖️</div>
+    </div>
+  </div>
+  <p class="benefits-disclaimer" style="max-width:1120px;margin-left:auto;margin-right:auto;">* Complemento alimenticio. No es un medicamento ni reemplaza tratamiento médico. Los resultados dependen de cada persona y sus hábitos.</p>
+</section>
+
+<!-- ══════════════════════════════
+     HOW TO USE
+══════════════════════════════ -->
+<section class="section section--white reveal hidden">
+  <div class="usage-layout">
+    <div class="usage-header">
+      <span class="label">Así de simple</span>
+      <h2 class="heading-1" style="margin-top:14px;max-width:560px;">Tu ritual INUPOW<br>en 3 pasos</h2>
+    </div>
+    <div class="usage-steps-grid">
+      <div class="usage-step-card reveal hidden" style="transition-delay:.05s">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <span class="step-label">Días 1–3 · Adaptación</span>
+          <div class="step-title">Empieza suave</div>
+          <p class="step-body">Toma ½ comprimido con tu comida principal. Deja que tu cuerpo reconozca los ingredientes y se adapte.</p>
+        </div>
+      </div>
+      <div class="usage-step-card reveal hidden" style="transition-delay:.1s">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <span class="step-label">Día 4 en adelante · Mantenimiento</span>
+          <div class="step-title">1 diario con alimentos</div>
+          <p class="step-body">1 comprimido al día con tu comida más abundante. Aquí está la mayor parte del beneficio.</p>
+        </div>
+      </div>
+      <div class="usage-step-card reveal hidden" style="transition-delay:.15s">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <span class="step-label">Opcional · Máximo</span>
+          <div class="step-title">Ajusta según tu cuerpo</div>
+          <p class="step-body">Según tu tolerancia puedes llegar a 2 comprimidos al día. Siempre con alimentos y abundante agua.</p>
+        </div>
+      </div>
+    </div>
+    <div class="usage-chips">
+      <span class="usage-chip">⏱ Frasco rinde 30–60 días</span>
+      <span class="usage-chip">💧 Siempre con agua</span>
+      <span class="usage-chip">🥗 Con alimentos</span>
+      <span class="usage-chip">🌱 Constancia = resultados</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     COMPARISON
+══════════════════════════════ -->
+<section class="section reveal hidden">
+  <div class="comparison-layout">
+    <div class="comparison-header-text">
+      <h2 class="heading-1">Lo que otras opciones<br>no te dan</h2>
+      <p class="body-lg" style="margin-top:14px;max-width:500px;margin-left:auto;margin-right:auto;">INUPOW no compite con estimulantes ni con dietas. Trabaja diferente.</p>
+    </div>
+    <div class="comp-table">
+      <div class="comp-thead">
+        <div>Característica</div>
+        <div>Dietas restrictivas</div>
+        <div>Termogénicos</div>
+        <div>INUPOW</div>
+      </div>
+      <div class="comp-tbody-row">
+        <div>Sin ansiedad ni rebote</div>
+        <div class="c-no">—</div><div class="c-no">—</div><div class="c-inupow">✓</div>
+      </div>
+      <div class="comp-tbody-row">
+        <div>Apoya la función hepática</div>
+        <div class="c-no">—</div><div class="c-no">—</div><div class="c-inupow">✓</div>
+      </div>
+      <div class="comp-tbody-row">
+        <div>Sin cafeína ni estimulantes</div>
+        <div class="c-yes">✓</div><div class="c-no">—</div><div class="c-inupow">✓</div>
+      </div>
+      <div class="comp-tbody-row">
+        <div>Fácil de mantener a largo plazo</div>
+        <div class="c-no">—</div><div class="c-no">—</div><div class="c-inupow">✓</div>
+      </div>
+      <div class="comp-tbody-row">
+        <div>Apoya la microbiota intestinal</div>
+        <div class="c-no">—</div><div class="c-no">—</div><div class="c-inupow">✓</div>
+      </div>
+      <div class="comp-tbody-row">
+        <div>100% vegetal y natural</div>
+        <div class="c-no">—</div><div class="c-no">—</div><div class="c-inupow">✓</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     TESTIMONIALS
+══════════════════════════════ -->
+<section class="section section--white reveal hidden">
+  <div class="testi-header">
+    <span class="label">Ellas ya lo usan</span>
+    <h2 class="heading-1" style="margin-top:14px;">Lo que dicen nuestras clientas</h2>
+    <p>Testimonios reales de mujeres colombianas que ya tienen INUPOW en su rutina diaria.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card testi-card--featured reveal hidden">
+      <div class="testi-quote-mark">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">Llevaba meses sintiéndome inflamada sin importar lo que comiera. En la tercera semana ya notaba mi abdomen mucho más plano y sin esa pesadez de siempre. No lo puedo creer. Llevo ya dos meses y sigo.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩</div>
+        <div>
+          <div class="testi-name" style="color:var(--white)">Laura M.</div>
+          <div class="testi-city">Bogotá · Clienta verificada</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal hidden" style="transition-delay:.05s">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">Lo empecé a tomar antes del almuerzo y desapareció esa ansiedad horrible de media tarde. Ya no como de más sin darme cuenta.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩‍🦱</div>
+        <div>
+          <div class="testi-name">Camila R.</div>
+          <div class="testi-city">Medellín</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal hidden" style="transition-delay:.1s">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">Me encanta que no me da taquicardia como otros suplementos. Es suave pero se siente el efecto desde la primera semana.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩‍🦰</div>
+        <div>
+          <div class="testi-name">Valentina G.</div>
+          <div class="testi-city">Cali</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal hidden" style="transition-delay:.05s">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">Mi digestión mejoró notablemente. Esa sensación de estar pesada después de comer ya casi no la tengo. Súper recomendado para todas.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">🧑‍🦳</div>
+        <div>
+          <div class="testi-name">Adriana P.</div>
+          <div class="testi-city">Barranquilla</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal hidden" style="transition-delay:.1s">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">Lo pido siempre en combo con el Probiofib. Juntos el efecto es increíble. Llevo 3 meses y es parte de mi rutina diaria.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩</div>
+        <div>
+          <div class="testi-name">Daniela F.</div>
+          <div class="testi-city">Pereira</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="testi-mid-cta reveal hidden">
+    <a href="#buybox" class="btn btn-solid btn-solid--lg">Quiero probarlo — $75.000 COP</a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     BRAND — dark
+══════════════════════════════ -->
+<section class="section section--dark reveal hidden">
+  <div class="brand-layout">
+    <div class="brand-text">
+      <span class="label">Quiénes somos</span>
+      <h2 class="heading-1" style="margin-top:14px;color:var(--white);">Somos Edén Muisca — bienestar natural con raíces colombianas</h2>
+      <p>Marca colombiana nacida del compromiso con el bienestar femenino. Formulamos suplementos naturales con ingredientes de alta calidad, respaldo científico y respeto por el cuerpo.</p>
+      <p style="font-size:.95rem;font-style:italic;color:rgba(255,255,255,.5);">"Sanar es un proceso, no un evento."</p>
+      <div class="brand-badges">
+        <span class="brand-badge">✓ INVIMA NSA-0015941-2024</span>
+        <span class="brand-badge">🌿 100% Vegetal</span>
+        <span class="brand-badge">🇨🇴 Marca Colombiana</span>
+        <span class="brand-badge">⚡ Sin Estimulantes</span>
+      </div>
+    </div>
+    <div class="brand-stats">
+      <div class="brand-stat"><div class="bs-num">6</div><div class="bs-lbl">Superalimentos en fórmula</div></div>
+      <div class="brand-stat"><div class="bs-num">100%</div><div class="bs-lbl">Vegetal y natural</div></div>
+      <div class="brand-stat"><div class="bs-num">0</div><div class="bs-lbl">Estimulantes artificiales</div></div>
+      <div class="brand-stat"><div class="bs-num">✓</div><div class="bs-lbl">Registro INVIMA vigente</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     BUY BOX
+══════════════════════════════ -->
+<section id="buybox" class="section section--white reveal hidden">
+  <div class="buybox-layout">
+    <div class="buybox-header">
+      <span class="label">Elige tu plan</span>
+      <h2 class="heading-1" style="margin-top:14px;">Empieza tu proceso hoy</h2>
+      <p>Mientras más tiempo le das a tu cuerpo, mejores los resultados.</p>
+    </div>
+    <div class="packages">
+      <div class="pkg reveal hidden" style="transition-delay:.05s" onclick="selectPkg(this)">
+        <div class="pkg-frascos">1 Frasco</div>
+        <div class="pkg-price">$75.000</div>
+        <div class="pkg-duration">COP · 30–60 días</div>
+        <p class="pkg-desc">Ideal para empezar y conocer el producto con tu propio cuerpo.</p>
+      </div>
+      <div class="pkg active reveal hidden" style="transition-delay:.1s" onclick="selectPkg(this)">
+        <div class="pkg-popular">Más popular</div>
+        <div class="pkg-frascos">2 Frascos</div>
+        <div class="pkg-price">$135.000</div>
+        <div class="pkg-duration">COP · 60–120 días</div>
+        <p class="pkg-desc">El tiempo mínimo recomendado para resultados sostenidos.</p>
+        <span class="pkg-saving">Ahorras $15.000</span>
+      </div>
+      <div class="pkg reveal hidden" style="transition-delay:.15s" onclick="selectPkg(this)">
+        <div class="pkg-frascos">3 Frascos</div>
+        <div class="pkg-price">$195.000</div>
+        <div class="pkg-duration">COP · 90–180 días · Mejor valor</div>
+        <p class="pkg-desc">El kit de transformación. Máximos resultados, precio por frasco más bajo.</p>
+        <span class="pkg-saving">Ahorras $30.000</span>
+      </div>
+    </div>
+    <div class="buybox-cta">
+      <a href="https://edenmuisca.com/products/inupow" target="_blank" class="btn btn-solid btn-solid--lg">Agregar al carrito →</a>
+    </div>
+    <div class="buybox-trust-row">
+      <span class="trust-chip trust-chip--dark">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Pago seguro
+      </span>
+      <span class="trust-chip trust-chip--dark">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        Envío a Colombia
+      </span>
+      <span class="trust-chip trust-chip--dark">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        INVIMA NSA-0015941-2024
+      </span>
+      <span class="trust-chip trust-chip--dark">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        Sin suscripción
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     FAQ
+══════════════════════════════ -->
+<section class="section reveal hidden">
+  <div class="faq-layout">
+    <div class="faq-header">
+      <h2 class="heading-1">Preguntas frecuentes</h2>
+      <p class="body-md" style="margin-top:12px;color:#888;">Todo lo que necesitas saber antes de empezar.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Cuánto tiempo tarda en hacer efecto? <span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner">Cada cuerpo es diferente. Muchas personas notan cambios en digestión desde la primera semana. Los efectos en metabolismo y peso se perciben generalmente entre 3 y 6 semanas de uso constante. La constancia es clave.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Puedo tomarlo si tengo gastritis? <span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner">Consulta primero con tu médico. El jengibre y la cúrcuma pueden ser intensos para estómagos muy sensibles. Si decides probarlo, empieza con ½ comprimido con alimentos. Suspende si sientes molestias.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Tiene cafeína o estimulantes? <span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner">No. INUPOW no contiene cafeína, teína ni ningún estimulante artificial. La energía que aporta proviene de la espirulina y el apoyo metabólico general de la fórmula.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Puedo tomarlo si estoy bajo tratamiento médico? <span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner">Siempre consulta con tu médico antes de combinar suplementos con medicamentos. Especialmente anticoagulantes o medicamentos para diabetes, ya que la cúrcuma puede interactuar.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Puedo tomarlo en embarazo o lactancia? <span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner">No recomendado sin supervisión médica. Consulta siempre con tu médico o ginecólogo antes de iniciar cualquier suplemento en estos períodos.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Cuánto dura un frasco? <span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner">El frasco tiene 60 comprimidos. 1 por día = 60 días. 2 por día = 30 días. Para empezar recomendamos 1 diario con tu comida principal.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Cómo hago mi pedido? <span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner">Directamente aquí seleccionando tu paquete y haciendo clic en agregar al carrito. También puedes escribirnos por WhatsApp. Hacemos envíos a toda Colombia.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     COMBOS
+══════════════════════════════ -->
+<section class="section section--white reveal hidden">
+  <div class="wrap">
+    <div class="combos-header">
+      <span class="label">Potencia tu proceso</span>
+      <h2 class="heading-1" style="margin-top:14px;">Combos recomendados con INUPOW</h2>
+    </div>
+    <div class="combos-grid">
+      <div class="combo-card reveal hidden" style="transition-delay:.05s">
+        <span class="combo-tag">Digestión completa</span>
+        <h3>Digestión + Metabolismo</h3>
+        <div class="combo-products">INUPOW + Probiofib</div>
+        <p>Microbiota, tránsito intestinal, desinflamación y metabolismo activo en un solo combo diario.</p>
+      </div>
+      <div class="combo-card reveal hidden" style="transition-delay:.1s">
+        <span class="combo-tag">Energía natural</span>
+        <h3>Energía Verde</h3>
+        <div class="combo-products">INUPOW + Té Matcha Edén</div>
+        <p>Metabolismo limpio, energía sostenida durante el día y control del peso sin nervios ni caída.</p>
+      </div>
+      <div class="combo-card reveal hidden" style="transition-delay:.05s">
+        <span class="combo-tag">Saciedad total</span>
+        <h3>Microbiota + Metabolismo</h3>
+        <div class="combo-products">INUPOW + Inulina</div>
+        <p>Doble prebiótico para máxima saciedad, mejor digestión y control de la ansiedad por comer.</p>
+      </div>
+      <div class="combo-card reveal hidden" style="transition-delay:.1s">
+        <span class="combo-tag">Kit completo</span>
+        <h3>Control Total</h3>
+        <div class="combo-products">INUPOW + Inulina + Probiofib + Matcha</div>
+        <p>El protocolo completo de bienestar digestivo, metabolismo, energía y control de peso. Para quien va en serio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     CLOSE
+══════════════════════════════ -->
+<section class="section section--dark reveal hidden">
+  <div class="close-layout">
+    <h2 class="heading-1">¿Qué pierdes con empezar?</h2>
+    <p>Tu cuerpo merece apoyo natural. No magia, no milagros — solo los ingredientes correctos, en la dosis correcta, con constancia. INUPOW es tu compañero de proceso.</p>
+    <div class="guarantee">
+      <div class="guarantee-icon">🛡️</div>
+      <div class="guarantee-body">
+        <h4>Garantía de satisfacción</h4>
+        <p>Si en 30 días de uso constante no notas ningún cambio, contáctanos. Tu bienestar es nuestra prioridad y trabajamos la solución contigo.</p>
+      </div>
+    </div>
+    <div class="close-cta">
+      <a href="#buybox" class="btn btn-solid btn-solid--lg" style="background:var(--gold);font-size:1.2rem;padding:22px 64px;">Agregar al carrito — $75.000 COP</a>
+      <div class="close-trust">
+        <span class="trust-chip">✓ INVIMA NSA-0015941-2024</span>
+        <span class="trust-chip">🌿 100% Vegetal</span>
+        <span class="trust-chip">📦 Envío Colombia</span>
+        <span class="trust-chip">🛡 Pago seguro</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     FOOTER
+══════════════════════════════ -->
+<footer>
+  <strong>Edén Muisca</strong> · INUPOW · INVIMA NSA-0015941-2024<br>
+  Complemento alimenticio, no medicamento. Los resultados pueden variar. Consulta con tu médico ante cualquier condición de salud.<br>
+  © 2026 Edén Muisca. Todos los derechos reservados.
+</footer>
+
+<script>
+  /* Header scroll */
+  const hdr = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    hdr.classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  /* Scroll reveal */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.remove('hidden');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.10 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  /* FAQ */
+  function toggleFaq(el) {
+    const item = el.closest('.faq-item');
+    const open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!open) item.classList.add('open');
+  }
+
+  /* Package selector */
+  function selectPkg(el) {
+    document.querySelectorAll('.pkg').forEach(p => p.classList.remove('active'));
+    el.classList.add('active');
+  }
+</script>
+</body>
+</html>
